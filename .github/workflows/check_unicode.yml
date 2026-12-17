@@ -11,7 +11,7 @@ jobs:
       issues: write
     steps:
       - name: Checkout source code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
       - name: Check unicode file state
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
